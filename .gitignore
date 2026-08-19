@@ -42,3 +42,6 @@ next-env.d.ts
 node_modules
 .env.local
 .next
+
+# scratch worktrees created by isolated Agent dispatches
+.claude/worktrees/
