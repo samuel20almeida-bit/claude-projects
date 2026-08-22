@@ -45,3 +45,8 @@ node_modules
 
 # scratch worktrees created by isolated Agent dispatches
 .claude/worktrees/
+
+# harness/tooling state (not project content)
+/.claude-flow/
+/.claude/proven-config.json
+/.claude/.proven-config-version
